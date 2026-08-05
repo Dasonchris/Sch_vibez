@@ -1,0 +1,623 @@
+{
+  "users": [
+    {
+      "id": "user_dasonchris",
+      "name": "Chris Dason",
+      "email": "dasonchris47@gmail.com",
+      "school": "University of Ghana",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=dason",
+      "isPremium": true,
+      "role": "admin",
+      "verified": true,
+      "createdAt": "2026-07-09T15:26:49.928Z"
+    },
+    {
+      "id": "user_admin",
+      "name": "Campus Moderator",
+      "email": "admin@studenthub.edu.gh",
+      "school": "UPSA",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=admin",
+      "isPremium": true,
+      "role": "admin",
+      "verified": true,
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "user_selorm",
+      "name": "Selorm Doe",
+      "email": "selorm@ug.edu.gh",
+      "school": "University of Ghana",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=selorm",
+      "isPremium": false,
+      "role": "student",
+      "verified": true,
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "user_kwame",
+      "name": "Kwame Appiah",
+      "email": "kwame@knust.edu.gh",
+      "school": "KNUST",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=kwame",
+      "isPremium": true,
+      "role": "student",
+      "verified": true,
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "user_aba",
+      "name": "Aba Mensah",
+      "email": "aba@upsa.edu.gh",
+      "school": "UPSA",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=aba",
+      "isPremium": false,
+      "role": "student",
+      "verified": true,
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "user_kofi",
+      "name": "Kofi Boateng",
+      "email": "kofi@gadgetgh.com",
+      "school": "UPSA",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=kofi",
+      "isPremium": false,
+      "role": "business",
+      "verified": true,
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "user_1783642225174",
+      "name": "Joshua Joe",
+      "email": "dasonchris234@gmail.com",
+      "school": "University of Ghana",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Joshua%20Joe",
+      "isPremium": false,
+      "role": "student",
+      "verified": true,
+      "createdAt": "2026-07-10T00:10:25.288Z"
+    },
+    {
+      "id": "user_1783887118877",
+      "name": "Seidu Rahinatu",
+      "email": "seidurahinatu@gmail.com",
+      "school": "University of Ghana",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Seidu%20Rahinatu",
+      "isPremium": false,
+      "role": "student",
+      "verified": true,
+      "createdAt": "2026-07-12T20:11:58.877Z"
+    },
+    {
+      "id": "user_1785401422494",
+      "name": "Dason Chris",
+      "email": "chrisedem123@gmail.com",
+      "school": "University of Ghana",
+      "country": "Ghana",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Dason%20Chris",
+      "isPremium": false,
+      "role": "business",
+      "verified": true,
+      "createdAt": "2026-07-30T08:50:22.494Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_1",
+      "userEmail": "selorm@ug.edu.gh",
+      "userName": "Selorm Doe",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=selorm",
+      "caption": "Has anyone tried the new campus shuttle route from Commonwealth Hall to East Wing? It saves so much walking time!",
+      "images": [
+        "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=800&auto=format&fit=crop&q=60"
+      ],
+      "likes": [
+        "kwame@knust.edu.gh",
+        "aba@upsa.edu.gh"
+      ],
+      "comments": [
+        {
+          "id": "comment_1_1",
+          "userName": "Kwame Appiah",
+          "userEmail": "kwame@knust.edu.gh",
+          "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=kwame",
+          "text": "Yes! Tested it yesterday. Completely worth it.",
+          "createdAt": "2026-07-09T15:26:49.944Z"
+        }
+      ],
+      "community": "University of Ghana",
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "post_2",
+      "userEmail": "kwame@knust.edu.gh",
+      "userName": "Kwame Appiah",
+      "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=kwame",
+      "caption": "Let's settle this once and for all: Is the Computer Science semester project too difficult this year?",
+      "images": [],
+      "likes": [
+        "selorm@ug.edu.gh"
+      ],
+      "comments": [
+        {
+          "id": "comment_2_1",
+          "userName": "Selorm Doe",
+          "userEmail": "selorm@ug.edu.gh",
+          "userAvatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=selorm",
+          "text": "It's definitely demanding, but we can do it if we pair program!",
+          "createdAt": "2026-07-09T15:26:49.944Z"
+        }
+      ],
+      "community": "Computer Science",
+      "poll": {
+        "question": "Is the Computer Science semester project too difficult?",
+        "options": [
+          {
+            "text": "Yes, way too hard!",
+            "votes": [
+              "kwame@knust.edu.gh",
+              "seidurahinatu@gmail.com"
+            ]
+          },
+          {
+            "text": "No, it's fair.",
+            "votes": [
+              "selorm@ug.edu.gh",
+              "aba@upsa.edu.gh"
+            ]
+          },
+          {
+            "text": "Need more guidance.",
+            "votes": []
+          }
+        ]
+      },
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    }
+  ],
+  "communities": [
+    {
+      "id": "comm_ug",
+      "name": "University of Ghana",
+      "description": "Legon campus official hub for student news, discussions, and updates.",
+      "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_knust",
+      "name": "KNUST",
+      "description": "Kwame Nkrumah University of Science and Technology campus forum for tech and sciences.",
+      "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_upsa",
+      "name": "UPSA",
+      "description": "University of Professional Studies, Accra. Platform for business and professional students.",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_ucc",
+      "name": "UCC",
+      "description": "University of Cape Coast official student circle. Excellent ocean side academia discussions.",
+      "image": "https://images.unsplash.com/photo-1498243691581-b148c5c3ef44?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_atu",
+      "name": "Accra Technical University",
+      "description": "ATU campus official student board, news, and marketplace discussions.",
+      "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_kstu",
+      "name": "Kumasi Technical University",
+      "description": "KsTU student board, tech forums and active trade channels.",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_ashesi",
+      "name": "Ashesi University",
+      "description": "Ashesi student circle centering on engineering, computer science, and leadership.",
+      "image": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_htu",
+      "name": "Ho Technical University",
+      "description": "HTU official student board, campus news, and Ho community chats.",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_uhas",
+      "name": "University of Health and Allied Sciences",
+      "description": "UHAS student forum focusing on medical research, health sciences, and campus news.",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_nursing",
+      "name": "Nursing Students",
+      "description": "A nationwide community connecting student nurses across Ghana.",
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_cs",
+      "name": "Computer Science",
+      "description": "Coding help, campus hackathons, project collabs, and Ghanaian tech job postings.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    },
+    {
+      "id": "comm_intl",
+      "name": "International Students",
+      "description": "A home away from home. Guide for accommodation, visas, and student life in Ghana.",
+      "image": "https://images.unsplash.com/photo-1577896851231-70ef18881754?w=600&auto=format&fit=crop&q=60",
+      "members": [],
+      "admin": "dasonchris47@gmail.com"
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat_1",
+      "senderEmail": "kwame@knust.edu.gh",
+      "senderName": "Anonymous Lion",
+      "receiverEmail": "aba@upsa.edu.gh",
+      "message": "Hello! Anyone from UPSA here? I am looking to exchange course materials for marketing research.",
+      "anonymous": true,
+      "anonymousName": "Anonymous Lion",
+      "read": true,
+      "createdAt": "2026-07-09T14:26:49.944Z"
+    },
+    {
+      "id": "chat_2",
+      "senderEmail": "aba@upsa.edu.gh",
+      "senderName": "Anonymous Eagle",
+      "receiverEmail": "kwame@knust.edu.gh",
+      "message": "Hi! Yes, I am at UPSA. I have the slides from Prof. Mensah's class. What class do you have?",
+      "anonymous": true,
+      "anonymousName": "Anonymous Eagle",
+      "read": true,
+      "createdAt": "2026-07-09T14:36:49.944Z"
+    },
+    {
+      "id": "chat_3",
+      "senderEmail": "kwame@knust.edu.gh",
+      "senderName": "Anonymous Lion",
+      "receiverEmail": "aba@upsa.edu.gh",
+      "message": "Excellent! I have the quantitative analysis notes. Let's exchange contacts so we can WhatsApp?",
+      "anonymous": true,
+      "anonymousName": "Anonymous Lion",
+      "read": false,
+      "createdAt": "2026-07-09T14:53:29.944Z"
+    }
+  ],
+  "contactExchanges": [
+    {
+      "id": "exc_1",
+      "senderEmail": "kwame@knust.edu.gh",
+      "receiverEmail": "aba@upsa.edu.gh",
+      "status": "pending",
+      "senderContact": "+233 24 555 6789 (WhatsApp)",
+      "receiverContact": "+233 55 999 1234 (Telegram)",
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    }
+  ],
+  "businesses": [
+    {
+      "id": "biz_kofi",
+      "ownerEmail": "kofi@gadgetgh.com",
+      "shopName": "Kofi's Tech Haven",
+      "description": "Affordable laptops, fast mi-fi routers, chargers, and laptop repairs on UPSA campus and surroundings.",
+      "products": [
+        {
+          "id": "prod_1",
+          "name": "HP ProBook 450 G8",
+          "price": 2800,
+          "description": "Intel Core i5, 16GB RAM, 512GB SSD. Perfect for programming and assignments.",
+          "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=60",
+          "category": "gadgets",
+          "contact": "0244123456"
+        },
+        {
+          "id": "prod_2",
+          "name": "MTN 4G Mifi Router",
+          "price": 180,
+          "description": "Superfast internet, connects up to 10 student devices. Comes with free 5GB data.",
+          "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600&auto=format&fit=crop&q=60",
+          "category": "gadgets",
+          "contact": "0244123456"
+        },
+        {
+          "id": "prod_3",
+          "name": "Premium Laptop Backpack",
+          "price": 120,
+          "description": "Waterproof campus backpack with USB charging port.",
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=60",
+          "category": "accessories",
+          "contact": "0244123456"
+        }
+      ],
+      "paymentStatus": "paid",
+      "expiryDate": "2027-01-05T15:26:49.944Z",
+      "verificationStatus": "approved",
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "biz_1785401422494",
+      "ownerEmail": "chrisedem123@gmail.com",
+      "shopName": "Dason Chris's Shop",
+      "description": "Business owner marketplace profile. Provide description and add gadgets, provisions, or student accessories.",
+      "products": [],
+      "paymentStatus": "pending",
+      "verificationStatus": "pending",
+      "createdAt": "2026-07-30T08:50:22.494Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_1",
+      "userEmail": "kwame@knust.edu.gh",
+      "amount": 50,
+      "reference": "REF-MOMO-910283",
+      "status": "success",
+      "paymentMethod": "MTN MoMo",
+      "subscriptionType": "premium",
+      "createdAt": "2026-07-04T15:26:49.944Z"
+    },
+    {
+      "id": "pay_2",
+      "userEmail": "kofi@gadgetgh.com",
+      "amount": 400,
+      "reference": "REF-MOMO-882194",
+      "status": "success",
+      "paymentMethod": "Telecel Cash",
+      "subscriptionType": "business",
+      "createdAt": "2026-06-29T15:26:49.944Z"
+    },
+    {
+      "id": "pay_1784049494088",
+      "userEmail": "chriskojo@gmail.com",
+      "amount": 400,
+      "reference": "REF-MOMO-272947",
+      "status": "success",
+      "paymentMethod": "MTN MoMo",
+      "subscriptionType": "business",
+      "createdAt": "2026-07-14T17:18:14.090Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep_1",
+      "reporterEmail": "aba@upsa.edu.gh",
+      "reportedItemType": "chat",
+      "reportedItemId": "chat_1",
+      "reason": "harassment",
+      "details": "Sent multiple unsolicited promotional links in the chat.",
+      "status": "resolved",
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not_1",
+      "userEmail": "selorm@ug.edu.gh",
+      "title": "New Comment",
+      "message": "Kwame Appiah commented on your post in University of Ghana.",
+      "type": "comment",
+      "read": false,
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "not_2",
+      "userEmail": "aba@upsa.edu.gh",
+      "title": "Contact Exchange Request",
+      "message": "An Anonymous user sent you a contact exchange request. Go to Chats to accept.",
+      "type": "contact_exchange",
+      "read": false,
+      "createdAt": "2026-07-09T15:26:49.944Z"
+    },
+    {
+      "id": "not_1783612453423",
+      "userEmail": "testverify@gmail.com",
+      "title": "Account Verified!",
+      "message": "Welcome to Student Hub, Test User! Start exploring community discussions, marketplaces, and anonymous chat.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-09T15:54:13.423Z"
+    },
+    {
+      "id": "not_1783642225710",
+      "userEmail": "dasonchris234@gmail.com",
+      "title": "Account Verified!",
+      "message": "Welcome to Student Hub, Joshua Joe! Start exploring community discussions, marketplaces, and anonymous chat.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-10T00:10:25.710Z"
+    },
+    {
+      "id": "not_1783887118877",
+      "userEmail": "seidurahinatu@gmail.com",
+      "title": "Account Verified!",
+      "message": "Welcome to Student Hub, Seidu Rahinatu! Start exploring community discussions, marketplaces, and anonymous chat.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-12T20:11:58.877Z"
+    },
+    {
+      "id": "not_1784044751792",
+      "userEmail": "chriskojo@gmail.com",
+      "title": "Account Verified!",
+      "message": "Welcome to Student Hub, Chris Kojo! Start exploring community discussions, marketplaces, and anonymous chat.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-14T15:59:11.792Z"
+    },
+    {
+      "id": "not_1784049494091",
+      "userEmail": "chriskojo@gmail.com",
+      "title": "Business Subscription Paid!",
+      "message": "Your GHC 400 subscription fee has been successfully received. Your store will go live once approved by the administrators.",
+      "type": "payment_success",
+      "read": false,
+      "createdAt": "2026-07-14T17:18:14.092Z"
+    },
+    {
+      "id": "not_1784121372295",
+      "userEmail": "tsegahchrist123@gmail.com",
+      "title": "Account Verified!",
+      "message": "Welcome to Student Hub, Christ.Tsegs! Start exploring community discussions, marketplaces, and anonymous chat.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-15T13:16:12.295Z"
+    },
+    {
+      "id": "not_1785401067662",
+      "userEmail": "kofi@gadgetgh.com",
+      "title": "Business Profile Approved!",
+      "message": "Your business store 'Kofi's Tech Haven' verification status is now: APPROVED.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-30T08:44:27.662Z"
+    },
+    {
+      "id": "not_1785401121866",
+      "userEmail": "kofi@gadgetgh.com",
+      "title": "Business Profile Approved!",
+      "message": "Your business store 'Kofi's Tech Haven' verification status is now: APPROVED.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-30T08:45:21.866Z"
+    },
+    {
+      "id": "not_1785401422494",
+      "userEmail": "chrisedem123@gmail.com",
+      "title": "Account Verified!",
+      "message": "Welcome to Student Hub, Dason Chris! Start exploring community discussions, marketplaces, and anonymous chat.",
+      "type": "business_approval",
+      "read": false,
+      "createdAt": "2026-07-30T08:50:22.494Z"
+    }
+  ],
+  "otps": {
+    "dasonchris1133@gmail.com": {
+      "otp": "906200",
+      "expiresAt": 1783614174511,
+      "tempUser": {
+        "name": "Chris Mensah",
+        "email": "dasonchris1133@gmail.com",
+        "password": "qwertyuiopzxcvbnm123",
+        "school": "Ho Technical University",
+        "country": "Ghana",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Chris%20Mensah",
+        "isPremium": false,
+        "role": "student",
+        "verified": false
+      }
+    },
+    "dasonchris234@gmail.com": {
+      "otp": "432027",
+      "expiresAt": 1783642825913,
+      "tempUser": {
+        "id": "user_1783642225174",
+        "name": "Joshua Joe",
+        "email": "dasonchris234@gmail.com",
+        "school": "University of Ghana",
+        "country": "Ghana",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Joshua%20Joe",
+        "isPremium": false,
+        "role": "student",
+        "verified": true,
+        "createdAt": "2026-07-10T00:10:25.288Z"
+      }
+    },
+    "seidurahinatu@gmail.com": {
+      "otp": "276794",
+      "expiresAt": 1783887718877,
+      "tempUser": {
+        "id": "user_1783887118877",
+        "name": "Seidu Rahinatu",
+        "email": "seidurahinatu@gmail.com",
+        "school": "University of Ghana",
+        "country": "Ghana",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Seidu%20Rahinatu",
+        "isPremium": false,
+        "role": "student",
+        "verified": true,
+        "createdAt": "2026-07-12T20:11:58.877Z"
+      }
+    },
+    "chriskojo@gmail.com": {
+      "otp": "763241",
+      "expiresAt": 1784045351793,
+      "tempUser": {
+        "id": "user_1784044751788",
+        "name": "Chris Kojo",
+        "email": "chriskojo@gmail.com",
+        "school": "Ho Technical University",
+        "country": "Ghana",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Chris%20Kojo",
+        "isPremium": false,
+        "role": "business",
+        "verified": true,
+        "createdAt": "2026-07-14T15:59:11.790Z"
+      }
+    },
+    "tsegahchrist123@gmail.com": {
+      "otp": "421506",
+      "expiresAt": 1784121972297,
+      "tempUser": {
+        "id": "user_1784121372294",
+        "name": "Christ.Tsegs",
+        "email": "tsegahchrist123@gmail.com",
+        "school": "Ho Technical University",
+        "country": "Ghana",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Christ.Tsegs",
+        "isPremium": false,
+        "role": "student",
+        "verified": true,
+        "createdAt": "2026-07-15T13:16:12.294Z"
+      }
+    },
+    "chrisedem123@gmail.com": {
+      "otp": "411118",
+      "expiresAt": 1785402022495,
+      "tempUser": {
+        "id": "user_1785401422494",
+        "name": "Dason Chris",
+        "email": "chrisedem123@gmail.com",
+        "school": "University of Ghana",
+        "country": "Ghana",
+        "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Dason%20Chris",
+        "isPremium": false,
+        "role": "business",
+        "verified": true,
+        "createdAt": "2026-07-30T08:50:22.494Z"
+      }
+    }
+  }
+}

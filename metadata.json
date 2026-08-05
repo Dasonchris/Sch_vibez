@@ -1,0 +1,6 @@
+{
+  "name": "Student Hub & Marketplace",
+  "description": "A full-stack student community, anonymous chat, and business marketplace portal with Mobile Money subscription integration and an admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
